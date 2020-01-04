@@ -22,6 +22,6 @@
     * https://cancam.jp/archives/711412
     * https://bltweb.jp/2019/12/10/blt2020newyear_n46_3-4_store/
 1. Click the extension icon. By default, the extension searches for all the images on the page.
-    [img1]
+    ![](https://raw.githubusercontent.com/shoushouminami/modelpress-downloader/master/wiki_images/others/img1.png)
 
 1. Click the Download button to download the original size images.
