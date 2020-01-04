@@ -1,6 +1,8 @@
 ### How to download images on mdpr.jp
 
-1. Go to a news article on mdpr.jp (such as https://mdpr.jp/news/detail/1926239) or the photo page for the same article (https://mdpr.jp/photo/detail/7376096).
+1. Go to a news article on mdpr.jp or the photo page for the same article. For example:
+    * News article https://mdpr.jp/news/detail/1926239
+    * Photo page https://mdpr.jp/photo/detail/7376096
 
 1. Click the extension icon. By default, the extension searches for images on the page only. You only need to do this one time.
 
