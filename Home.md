@@ -13,3 +13,5 @@ This extension works on the following websites. You can click on the correspondi
 * facebook.com [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
 * cancam.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
 * bltweb.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
+
+If you have an additional website that you want this extension to support, please [post on the issues page](https://github.com/shoushouminami/modelpress-downloader/issues).
