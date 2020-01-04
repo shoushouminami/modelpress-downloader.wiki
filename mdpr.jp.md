@@ -1,4 +1,4 @@
-# How to Download images on mdpr.jp
+### How to download images on mdpr.jp
 
 1. Go to a news article on mdpr.jp (such as https://mdpr.jp/news/detail/1926239) or the photo page for the same article (https://mdpr.jp/photo/detail/7376096).
 
