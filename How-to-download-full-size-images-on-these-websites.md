@@ -1,0 +1,27 @@
+### How to download full size images on these websites:
+* tokyopopline.com
+* news.dwango.jp 
+* popwave.jp
+* mikan-incomplete.com
+* blog.nogizaka46.com
+* twitter.com
+* bilibili.com/read
+* facebook.com
+* cancam.jp 
+* bltweb.jp
+
+1. Go to a news article on any of the above sites. For example:
+    * https://tokyopopline.com/archives/123926
+    * https://news.dwango.jp/idol/41211-1909
+    * http://popwave.jp/archives/6921
+    * https://mikan-incomplete.com/game/55932
+    * http://blog.nogizaka46.com/minami.hoshino/2019/05/050914.php
+    * https://twitter.com/nogizaka46
+    * https://www.bilibili.com/read/cv2815644
+    * https://www.facebook.com/nogizaka46/
+    * https://cancam.jp/archives/711412
+    * https://bltweb.jp/2019/12/10/blt2020newyear_n46_3-4_store/
+1. Click the extension icon. By default, the extension searches for all the images on the page.
+    [img1]
+
+1. Click the Download button to download the original size images.
