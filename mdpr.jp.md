@@ -4,7 +4,7 @@
     * News article https://mdpr.jp/news/detail/1926239
     * Photo page https://mdpr.jp/photo/detail/7376096
 
-1. Click the extension icon. By default, the extension searches for images on the page only.
+1. Click the extension icon. By default, the extension searches for images only on the page.
 
     ![](https://raw.githubusercontent.com/shoushouminami/modelpress-downloader/master/wiki_images/mdpr.jp/img1.png)
 
