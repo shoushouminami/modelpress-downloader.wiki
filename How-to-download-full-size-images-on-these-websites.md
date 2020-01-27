@@ -1,15 +1,4 @@
-### How to download full size images on these websites:
-* tokyopopline.com
-* news.dwango.jp 
-* popwave.jp
-* mikan-incomplete.com
-* blog.nogizaka46.com
-* twitter.com
-* bilibili.com/read
-* facebook.com
-* cancam.jp 
-* bltweb.jp
-
+### How to download full size images on supported websites:
 1. Go to a news article on any of the above sites. For example:
     * https://tokyopopline.com/archives/123926
     * https://news.dwango.jp/idol/41211-1909
