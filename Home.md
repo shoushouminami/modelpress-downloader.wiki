@@ -3,6 +3,10 @@ Welcome to the modelpress-downloader wiki!
 This extension works on the following websites. You can click on the corresponding link to learn how to use the extension on each website:
 
 * mdpr.jp: [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/mdpr.jp)
+* thetv.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
+* apress.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
+* news.mynavi.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
+* times.abema.tv [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
 * tokyopopline.com [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
 * news.dwango.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
 * popwave.jp [how to](https://github.com/shoushouminami/modelpress-downloader/wiki/How-to-download-full-size-images-on-these-websites)
