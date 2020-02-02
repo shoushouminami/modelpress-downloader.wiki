@@ -1,5 +1,5 @@
 ### How to download full size images on supported websites:
-1. Go to a news article on any of the above sites. For example:
+1. Go to a news article on any of the supported sites. For example:
     * https://tokyopopline.com/archives/123926
     * https://news.dwango.jp/idol/41211-1909
     * http://popwave.jp/archives/6921
