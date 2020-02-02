@@ -10,6 +10,10 @@
     * https://www.facebook.com/nogizaka46/
     * https://cancam.jp/archives/711412
     * https://bltweb.jp/2019/12/10/blt2020newyear_n46_3-4_store/
+    * https://apress.jp/archives/10040
+    * https://news.mynavi.jp/article/20190612-842046/
+    * https://times.abema.tv/posts/7039728
+    * https://thetv.jp/news/detail/204813/
 1. Click the extension icon. By default, the extension searches for all the images on the page.
     ![](https://raw.githubusercontent.com/shoushouminami/modelpress-downloader/master/wiki_images/others/img1.png)
 
